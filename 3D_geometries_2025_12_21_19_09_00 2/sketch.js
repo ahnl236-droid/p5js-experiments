@@ -1,23 +1,23 @@
-/*
- * @name Geometries
- * @arialabel Seven 3D shapes in neon gradient rotating on a white background. Shapes include cube, cylinder, ring, pyramid, sphere, plane, and ellipsoid.
- * @description There are seven 3D primitives in p5 now.
- */
-
 function setup() {
-  createCanvas(710, 400, WEBGL);
+  // CHANGED: canvas size
+  createCanvas(900, 500, WEBGL);
 
   describe(
-    'a 3d example containing seven primitive objects, a plane, box, cylinder, cone, torus, sphere, and ellipsoid.'
+    'A 3D example containing seven rotating primitive objects with a softer color palette.'
   );
 }
 
 function draw() {
-  background(250);
+  // CHANGED: background color
+  background(235, 232, 225); // warm light gray
 
+  // CHANGED: material color
+  ambientLight(150);
+  directionalLight(255, 255, 255, 0.25, 0.25, -1);
   normalMaterial();
+
   push();
-  translate(-240, -100, 0);
+  translate(-280, -120, 0);
   rotateZ(frameCount * 0.01);
   rotateX(frameCount * 0.01);
   rotateY(frameCount * 0.01);
@@ -25,7 +25,7 @@ function draw() {
   pop();
 
   push();
-  translate(0, -100, 0);
+  translate(0, -120, 0);
   rotateZ(frameCount * 0.01);
   rotateX(frameCount * 0.01);
   rotateY(frameCount * 0.01);
@@ -33,7 +33,7 @@ function draw() {
   pop();
 
   push();
-  translate(240, -100, 0);
+  translate(280, -120, 0);
   rotateZ(frameCount * 0.01);
   rotateX(frameCount * 0.01);
   rotateY(frameCount * 0.01);
@@ -41,7 +41,7 @@ function draw() {
   pop();
 
   push();
-  translate(-250, 100, 0);
+  translate(-280, 120, 0);
   rotateZ(frameCount * 0.01);
   rotateX(frameCount * 0.01);
   rotateY(frameCount * 0.01);
@@ -49,7 +49,7 @@ function draw() {
   pop();
 
   push();
-  translate(-75, 100, 0);  
+  translate(-90, 120, 0);
   rotateZ(frameCount * 0.01);
   rotateX(frameCount * 0.01);
   rotateY(frameCount * 0.01);
@@ -57,7 +57,7 @@ function draw() {
   pop();
 
   push();
-  translate(100, 100, 0);
+  translate(120, 120, 0);
   rotateZ(frameCount * 0.01);
   rotateX(frameCount * 0.01);
   rotateY(frameCount * 0.01);
@@ -65,7 +65,7 @@ function draw() {
   pop();
 
   push();
-  translate(275, 100, 0);
+  translate(320, 120, 0);
   rotateZ(frameCount * 0.01);
   rotateX(frameCount * 0.01);
   rotateY(frameCount * 0.01);
