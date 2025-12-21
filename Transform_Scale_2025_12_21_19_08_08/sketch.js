@@ -23,6 +23,7 @@ function draw() {
   // First square (dark)
   scale(s);
   fill(60, 55, 50); // dark brown
+  
   rect(0, 0, 60, 60);
 
   // Second square (light)
